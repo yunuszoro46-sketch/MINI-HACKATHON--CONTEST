@@ -14,7 +14,7 @@ An AI-powered e-commerce product search and discovery application built during a
 * **Modern UI/UX:** Clean, responsive interface built with modern web components and optimized layout transitions.
 * **Fast Performance:** Server-side rendering and client-side state optimization for minimal latency.
 
----
+--
 
 ## Tech Stack
 
